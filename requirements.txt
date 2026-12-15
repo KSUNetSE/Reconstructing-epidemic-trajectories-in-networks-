@@ -1,0 +1,12 @@
+# Core scientific stack for the two-stage framework.
+# Versions are left unpinned; the code targets Python 3.11+ and recent releases of these libraries.
+numpy
+scipy
+filterpy   # delay-aware linear Kalman/RTS comparison in A3_run_filterpy.py
+networkx
+pandas
+matplotlib
+tqdm
+openpyxl    # required by pandas to read the .xlsx COVID inputs
+geopandas   # country polygons for the world maps
+shapely     # geometry for the world maps
