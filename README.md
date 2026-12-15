@@ -2,8 +2,6 @@
 
 Code and data for the paper "Reconstructing epidemic trajectories in networks from delayed surveillance reports", submitted to `Network Modeling Analysis in Health Informatics and Bioinformatics` (Springer Nature).
 
-B-RDD removes reporting delays from infection, recovery and death counts. The reconstructed curves are then used to rank nodes by influence.
-
 ## Setup
 
 Python 3.11 or newer.
@@ -31,7 +29,7 @@ python A1_run_synthetic.py
 | `A6_scaling.py` | Runtime as the network size grows |
 | `A7_make_paper_figures.py` | Draws the paper figures |
 
-A1 to A6 are independent and save their results in `results/`. A7 reads those results and writes the figures to `results/figures/`, so run it last. A7 downloads country shapes from Natural Earth for the maps, so it needs an internet connection.
+A1 to A6 are independent and save their results in `results/`. A7 plots the figures in `results/figures/`.
 
 All settings, such as seeds, number of workers and experiment sizes, are in `src/config.py`.
 
