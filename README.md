@@ -35,5 +35,5 @@ All settings, such as seeds, number of workers and experiment sizes, are in `src
 
 ## Data
 
-- `src/data/europe/`: daily infected, recovered and death counts for Denmark, Germany, Italy, Romania, Spain and Turkey.
-- `src/data/america/`: daily infected, recovered and death counts for 18 countries in the Americas.
+- `src/data/europe/`: daily infected, recovered and death counts for Denmark, Germany, Italy, Romania, Spain and Turkey. Source: L. Ma, "COVID-19 daily infected, recovered and death number in each region", figshare, 2023. [doi:10.6084/m9.figshare.22639519.v1](https://doi.org/10.6084/m9.figshare.22639519.v1)
+- `src/data/america/`: daily infected, recovered and death counts for 18 countries in the Americas. Source: Center for Systems Science and Engineering (CSSE) at Johns Hopkins University, "COVID-19 Data Repository: Global Time Series", 2020. [github.com/CSSEGISandData/COVID-19](https://github.com/CSSEGISandData/COVID-19)
