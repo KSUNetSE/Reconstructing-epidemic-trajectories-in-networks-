@@ -13,7 +13,7 @@ from scipy.optimize._differentialevolution import DifferentialEvolutionSolver
 from tqdm import tqdm
 
 from config import (A4_BRDD_CAP, A4_COOLDOWN_SECONDS, A4_MA_CAP, A4_REALIZATIONS, A4_RESULTS, A4_TOPOLOGY, WORKERS,
-                    DELAY_MEAN_SCALE, MA_BATCH_SIZE, MA_REVISION, MUTATION, POPSIZE, RECOMBINATION, SEARCH_BOUNDS,
+                    DELAY_MEAN_SCALE, MA_BATCH_SIZE, MUTATION, POPSIZE, RECOMBINATION, SEARCH_BOUNDS,
                     SEED, TARGET)
 from data_io import make_dir
 from delay import active_reports, delay_parameters, inject_reporting_delay, ma_candidate, ma_kernels
@@ -50,7 +50,6 @@ def configuration():
         "brdd": f"rand1bin, deferred, Latin hypercube, F={MUTATION}, CR={RECOMBINATION}, no polish",
         "brdd_popsize_multiplier": POPSIZE,
         "search_bounds": SEARCH_BOUNDS,
-        "ma_revision": MA_REVISION,
         "ma_sampling": "Independent uniform p in [0,1), mean in [0,30), lambda=p*mean; D,I,R order",
         "numpy": np.__version__,
         "scipy": scipy.__version__,
