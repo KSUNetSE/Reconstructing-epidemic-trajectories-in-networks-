@@ -1,6 +1,8 @@
-# Reconstructing epidemic trajectories in networks
+# Reconstructing epidemic trajectories in networks from delayed surveillance reports
 
-Code and data for the two-stage framework. Stage 1 (B-RDD) removes reporting delays from infection, recovery and death counts. Stage 2 ranks nodes by influence using the reconstructed curves.
+Code and data for the paper "Reconstructing epidemic trajectories in networks from delayed surveillance reports", submitted to [Network Modeling Analysis in Health Informatics and Bioinformatics](https://link.springer.com/journal/13721) (Springer Nature).
+
+B-RDD removes reporting delays from infection, recovery and death counts. The reconstructed curves are then used to rank nodes by influence.
 
 ## Setup
 
